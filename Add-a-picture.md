@@ -1,0 +1,1 @@
+Steps on how to add a picture to your page.
