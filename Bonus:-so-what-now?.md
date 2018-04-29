@@ -1,0 +1,1 @@
+Add some hints around Bootstrap, Emoji, Gifs and other ideas on how to add some flair.
