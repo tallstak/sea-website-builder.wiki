@@ -1,0 +1,12 @@
+* [Project Setup](https://github.com/tallstak/sea-website-builder/wiki/Setup:-prerequisites-and-programs)
+* [HTML Overview](https://github.com/tallstak/sea-website-builder/wiki/HTML-Overview)
+* [Create the Page](https://github.com/tallstak/sea-website-builder/wiki/Create-a-new-page)
+* [Add a summary](https://github.com/tallstak/sea-website-builder/wiki/Add-a-summary)
+* [Add a picture](https://github.com/tallstak/sea-website-builder/wiki/Add-a-picture)
+* [CSS Overview](https://github.com/tallstak/sea-website-builder/wiki/CSS-overview)
+* [Initial zhoosing](https://github.com/tallstak/sea-website-builder/wiki/Beautification-and-zhooshing)
+* [Additional info](https://github.com/tallstak/sea-website-builder/wiki/Additional-information)
+* [Zhoosing: second pass](https://github.com/tallstak/sea-website-builder/wiki/Beautification-and-zhooshing)
+* [Bonus: what's next?](https://github.com/tallstak/sea-website-builder/wiki/Bonus:-so-what-now%3F)
+* [Yay! High Five!](https://github.com/tallstak/sea-website-builder/wiki/High-five!)
+
