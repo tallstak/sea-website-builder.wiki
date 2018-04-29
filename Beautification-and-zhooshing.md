@@ -1,0 +1,1 @@
+Steps on how to add a background color, a custom font, vertical spacing and horizontal centering.
