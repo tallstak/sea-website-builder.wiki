@@ -1,0 +1,1 @@
+Steps to download Chrome and Sublime Text here.
