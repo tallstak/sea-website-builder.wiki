@@ -1,0 +1,1 @@
+Add steps on how to add additional details such as how you built the project, what background information you learned along the way, what lessons you may have learned during construction and research, and what you would do if you had more time to spend on the project.
