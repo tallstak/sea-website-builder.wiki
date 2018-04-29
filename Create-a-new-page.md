@@ -1,0 +1,1 @@
+Steps on how to create a page, add a hello message, and open it in Chrome.
