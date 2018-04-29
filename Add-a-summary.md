@@ -1,0 +1,1 @@
+Steps on how to add a title, a subtitle with your name, and a summary of the project.
