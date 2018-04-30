@@ -1,4 +1,5 @@
-Welcome to the sea-website-builder wiki!
+# Welcome!
+This is a tutorial for building a website, specificlally for a science project, but you could put anything you'd like to show the world on your site. Hopefully you'll learn some HTML and CSS along the way, and feel inspired to continue learning more about web development.
 
 Outline:
 * Example project

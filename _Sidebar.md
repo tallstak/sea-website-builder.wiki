@@ -1,5 +1,6 @@
-* [Step 0: Example Project](https://github.com/tallstak/sea-website-builder/wiki/Step-0:-Example-Project)
-* [Step 1: Project Setup](https://github.com/tallstak/sea-website-builder/wiki/Step-1:-Project-Setup)
+* [Home](https://github.com/tallstak/sea-website-builder/wiki)
+* [Step 0: Project Setup](https://github.com/tallstak/sea-website-builder/wiki/Step-0:-Project-Setup)
+* [Step 1: Example Project](https://github.com/tallstak/sea-website-builder/wiki/Step-1:-Example-Project)
 * [Step 2: HTML Overview](https://github.com/tallstak/sea-website-builder/wiki/Step-2:-HTML-Overview)
 * [Step 3: Create the Page](https://github.com/tallstak/sea-website-builder/wiki/Step-3:-Create-the-Page)
 * [Step 4: Add a Summary](https://github.com/tallstak/sea-website-builder/wiki/Step-4:-Add-a-Summary)

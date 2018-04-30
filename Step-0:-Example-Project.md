@@ -1,1 +1,0 @@
-Steps to download and open the example project in Chrome here.
