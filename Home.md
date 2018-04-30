@@ -25,6 +25,7 @@ Outline:
   * Title and Subtitle Spacing
   * Centering
 * Bonus!
+  * Social links
   * Emoji
   * Gifs
   * Bootstrap
